@@ -1,0 +1,470 @@
+{
+  "background_hex": "#F00A05",
+  "background_rgb": [
+    240,
+    10,
+    5
+  ],
+  "center_frame": 234,
+  "anchors": {
+    "UP": 20,
+    "UP_RIGHT": 56,
+    "RIGHT": 76,
+    "DOWN_RIGHT": 102,
+    "DOWN": 118,
+    "DOWN_LEFT": 140,
+    "LEFT": 165,
+    "UP_LEFT": 185,
+    "CENTER": 234
+  },
+  "frames": [
+    {
+      "index": 0,
+      "filename": "frame_00.webp",
+      "angle_deg": 0.0,
+      "angle_rad": 0.0,
+      "source_frame": 20
+    },
+    {
+      "index": 1,
+      "filename": "frame_01.webp",
+      "angle_deg": 5.625,
+      "angle_rad": 0.0982,
+      "source_frame": 24
+    },
+    {
+      "index": 2,
+      "filename": "frame_02.webp",
+      "angle_deg": 11.25,
+      "angle_rad": 0.1963,
+      "source_frame": 29
+    },
+    {
+      "index": 3,
+      "filename": "frame_03.webp",
+      "angle_deg": 16.875,
+      "angle_rad": 0.2945,
+      "source_frame": 34
+    },
+    {
+      "index": 4,
+      "filename": "frame_04.webp",
+      "angle_deg": 22.5,
+      "angle_rad": 0.3927,
+      "source_frame": 38
+    },
+    {
+      "index": 5,
+      "filename": "frame_05.webp",
+      "angle_deg": 28.125,
+      "angle_rad": 0.4909,
+      "source_frame": 42
+    },
+    {
+      "index": 6,
+      "filename": "frame_06.webp",
+      "angle_deg": 33.75,
+      "angle_rad": 0.589,
+      "source_frame": 47
+    },
+    {
+      "index": 7,
+      "filename": "frame_07.webp",
+      "angle_deg": 39.375,
+      "angle_rad": 0.6872,
+      "source_frame": 52
+    },
+    {
+      "index": 8,
+      "filename": "frame_08.webp",
+      "angle_deg": 45.0,
+      "angle_rad": 0.7854,
+      "source_frame": 56
+    },
+    {
+      "index": 9,
+      "filename": "frame_09.webp",
+      "angle_deg": 50.625,
+      "angle_rad": 0.8836,
+      "source_frame": 58
+    },
+    {
+      "index": 10,
+      "filename": "frame_10.webp",
+      "angle_deg": 56.25,
+      "angle_rad": 0.9817,
+      "source_frame": 61
+    },
+    {
+      "index": 11,
+      "filename": "frame_11.webp",
+      "angle_deg": 61.875,
+      "angle_rad": 1.0799,
+      "source_frame": 64
+    },
+    {
+      "index": 12,
+      "filename": "frame_12.webp",
+      "angle_deg": 67.5,
+      "angle_rad": 1.1781,
+      "source_frame": 66
+    },
+    {
+      "index": 13,
+      "filename": "frame_13.webp",
+      "angle_deg": 73.125,
+      "angle_rad": 1.2763,
+      "source_frame": 68
+    },
+    {
+      "index": 14,
+      "filename": "frame_14.webp",
+      "angle_deg": 78.75,
+      "angle_rad": 1.3744,
+      "source_frame": 71
+    },
+    {
+      "index": 15,
+      "filename": "frame_15.webp",
+      "angle_deg": 84.375,
+      "angle_rad": 1.4726,
+      "source_frame": 74
+    },
+    {
+      "index": 16,
+      "filename": "frame_16.webp",
+      "angle_deg": 90.0,
+      "angle_rad": 1.5708,
+      "source_frame": 76
+    },
+    {
+      "index": 17,
+      "filename": "frame_17.webp",
+      "angle_deg": 95.625,
+      "angle_rad": 1.669,
+      "source_frame": 79
+    },
+    {
+      "index": 18,
+      "filename": "frame_18.webp",
+      "angle_deg": 101.25,
+      "angle_rad": 1.7671,
+      "source_frame": 82
+    },
+    {
+      "index": 19,
+      "filename": "frame_19.webp",
+      "angle_deg": 106.875,
+      "angle_rad": 1.8653,
+      "source_frame": 86
+    },
+    {
+      "index": 20,
+      "filename": "frame_20.webp",
+      "angle_deg": 112.5,
+      "angle_rad": 1.9635,
+      "source_frame": 89
+    },
+    {
+      "index": 21,
+      "filename": "frame_21.webp",
+      "angle_deg": 118.125,
+      "angle_rad": 2.0617,
+      "source_frame": 92
+    },
+    {
+      "index": 22,
+      "filename": "frame_22.webp",
+      "angle_deg": 123.75,
+      "angle_rad": 2.1598,
+      "source_frame": 96
+    },
+    {
+      "index": 23,
+      "filename": "frame_23.webp",
+      "angle_deg": 129.375,
+      "angle_rad": 2.258,
+      "source_frame": 99
+    },
+    {
+      "index": 24,
+      "filename": "frame_24.webp",
+      "angle_deg": 135.0,
+      "angle_rad": 2.3562,
+      "source_frame": 102
+    },
+    {
+      "index": 25,
+      "filename": "frame_25.webp",
+      "angle_deg": 140.625,
+      "angle_rad": 2.4544,
+      "source_frame": 104
+    },
+    {
+      "index": 26,
+      "filename": "frame_26.webp",
+      "angle_deg": 146.25,
+      "angle_rad": 2.5525,
+      "source_frame": 106
+    },
+    {
+      "index": 27,
+      "filename": "frame_27.webp",
+      "angle_deg": 151.875,
+      "angle_rad": 2.6507,
+      "source_frame": 108
+    },
+    {
+      "index": 28,
+      "filename": "frame_28.webp",
+      "angle_deg": 157.5,
+      "angle_rad": 2.7489,
+      "source_frame": 110
+    },
+    {
+      "index": 29,
+      "filename": "frame_29.webp",
+      "angle_deg": 163.125,
+      "angle_rad": 2.8471,
+      "source_frame": 112
+    },
+    {
+      "index": 30,
+      "filename": "frame_30.webp",
+      "angle_deg": 168.75,
+      "angle_rad": 2.9452,
+      "source_frame": 114
+    },
+    {
+      "index": 31,
+      "filename": "frame_31.webp",
+      "angle_deg": 174.375,
+      "angle_rad": 3.0434,
+      "source_frame": 116
+    },
+    {
+      "index": 32,
+      "filename": "frame_32.webp",
+      "angle_deg": 180.0,
+      "angle_rad": 3.1416,
+      "source_frame": 118
+    },
+    {
+      "index": 33,
+      "filename": "frame_33.webp",
+      "angle_deg": 185.625,
+      "angle_rad": 3.2398,
+      "source_frame": 121
+    },
+    {
+      "index": 34,
+      "filename": "frame_34.webp",
+      "angle_deg": 191.25,
+      "angle_rad": 3.3379,
+      "source_frame": 124
+    },
+    {
+      "index": 35,
+      "filename": "frame_35.webp",
+      "angle_deg": 196.875,
+      "angle_rad": 3.4361,
+      "source_frame": 126
+    },
+    {
+      "index": 36,
+      "filename": "frame_36.webp",
+      "angle_deg": 202.5,
+      "angle_rad": 3.5343,
+      "source_frame": 129
+    },
+    {
+      "index": 37,
+      "filename": "frame_37.webp",
+      "angle_deg": 208.125,
+      "angle_rad": 3.6325,
+      "source_frame": 132
+    },
+    {
+      "index": 38,
+      "filename": "frame_38.webp",
+      "angle_deg": 213.75,
+      "angle_rad": 3.7306,
+      "source_frame": 134
+    },
+    {
+      "index": 39,
+      "filename": "frame_39.webp",
+      "angle_deg": 219.375,
+      "angle_rad": 3.8288,
+      "source_frame": 137
+    },
+    {
+      "index": 40,
+      "filename": "frame_40.webp",
+      "angle_deg": 225.0,
+      "angle_rad": 3.927,
+      "source_frame": 140
+    },
+    {
+      "index": 41,
+      "filename": "frame_41.webp",
+      "angle_deg": 230.625,
+      "angle_rad": 4.0252,
+      "source_frame": 143
+    },
+    {
+      "index": 42,
+      "filename": "frame_42.webp",
+      "angle_deg": 236.25,
+      "angle_rad": 4.1233,
+      "source_frame": 146
+    },
+    {
+      "index": 43,
+      "filename": "frame_43.webp",
+      "angle_deg": 241.875,
+      "angle_rad": 4.2215,
+      "source_frame": 149
+    },
+    {
+      "index": 44,
+      "filename": "frame_44.webp",
+      "angle_deg": 247.5,
+      "angle_rad": 4.3197,
+      "source_frame": 152
+    },
+    {
+      "index": 45,
+      "filename": "frame_45.webp",
+      "angle_deg": 253.125,
+      "angle_rad": 4.4179,
+      "source_frame": 156
+    },
+    {
+      "index": 46,
+      "filename": "frame_46.webp",
+      "angle_deg": 258.75,
+      "angle_rad": 4.516,
+      "source_frame": 159
+    },
+    {
+      "index": 47,
+      "filename": "frame_47.webp",
+      "angle_deg": 264.375,
+      "angle_rad": 4.6142,
+      "source_frame": 162
+    },
+    {
+      "index": 48,
+      "filename": "frame_48.webp",
+      "angle_deg": 270.0,
+      "angle_rad": 4.7124,
+      "source_frame": 165
+    },
+    {
+      "index": 49,
+      "filename": "frame_49.webp",
+      "angle_deg": 275.625,
+      "angle_rad": 4.8106,
+      "source_frame": 168
+    },
+    {
+      "index": 50,
+      "filename": "frame_50.webp",
+      "angle_deg": 281.25,
+      "angle_rad": 4.9087,
+      "source_frame": 170
+    },
+    {
+      "index": 51,
+      "filename": "frame_51.webp",
+      "angle_deg": 286.875,
+      "angle_rad": 5.0069,
+      "source_frame": 172
+    },
+    {
+      "index": 52,
+      "filename": "frame_52.webp",
+      "angle_deg": 292.5,
+      "angle_rad": 5.1051,
+      "source_frame": 175
+    },
+    {
+      "index": 53,
+      "filename": "frame_53.webp",
+      "angle_deg": 298.125,
+      "angle_rad": 5.2033,
+      "source_frame": 178
+    },
+    {
+      "index": 54,
+      "filename": "frame_54.webp",
+      "angle_deg": 303.75,
+      "angle_rad": 5.3014,
+      "source_frame": 180
+    },
+    {
+      "index": 55,
+      "filename": "frame_55.webp",
+      "angle_deg": 309.375,
+      "angle_rad": 5.3996,
+      "source_frame": 182
+    },
+    {
+      "index": 56,
+      "filename": "frame_56.webp",
+      "angle_deg": 315.0,
+      "angle_rad": 5.4978,
+      "source_frame": 185
+    },
+    {
+      "index": 57,
+      "filename": "frame_57.webp",
+      "angle_deg": 320.625,
+      "angle_rad": 5.596,
+      "source_frame": 187
+    },
+    {
+      "index": 58,
+      "filename": "frame_58.webp",
+      "angle_deg": 326.25,
+      "angle_rad": 5.6941,
+      "source_frame": 188
+    },
+    {
+      "index": 59,
+      "filename": "frame_59.webp",
+      "angle_deg": 331.875,
+      "angle_rad": 5.7923,
+      "source_frame": 190
+    },
+    {
+      "index": 60,
+      "filename": "frame_60.webp",
+      "angle_deg": 337.5,
+      "angle_rad": 5.8905,
+      "source_frame": 192
+    },
+    {
+      "index": 61,
+      "filename": "frame_61.webp",
+      "angle_deg": 343.125,
+      "angle_rad": 5.9887,
+      "source_frame": 193
+    },
+    {
+      "index": 62,
+      "filename": "frame_62.webp",
+      "angle_deg": 348.75,
+      "angle_rad": 6.0868,
+      "source_frame": 195
+    },
+    {
+      "index": 63,
+      "filename": "frame_63.webp",
+      "angle_deg": 354.375,
+      "angle_rad": 6.185,
+      "source_frame": 196
+    }
+  ]
+}

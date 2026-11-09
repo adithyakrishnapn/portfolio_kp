@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production and tool-generated builds
+dist/
+dist.zip
+.vite/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Test, coverage, and cache output
+coverage/
+.cache/
+*.log
+npm-debug.log*
+
+# Generated media-analysis output
+__pycache__/
+video_info.json
+face_crops/
+inspect_frames/
+direction_test/
+contact_sheet.jpg
+preview.png
+br_corner.jpg
