@@ -98,17 +98,17 @@ const galleryItems = [
       {
         path: '3d-art/Unreal engine/Forsaken depth .mp4',
         type: 'youtube',
-        youtubeId: 'F6BOCnwy6FU',
+        youtubeId: '6zHF80aC2_8',
       },
       {
         path: '3d-art/Unreal engine/arcane empire.mp4',
         type: 'youtube',
-        youtubeId: 'oPeH3lmMgQM',
+        youtubeId: 'F-fFcO_fYqs',
       },
       {
         path: '3d-art/Unreal engine/silent currents.mp4',
         type: 'youtube',
-        youtubeId: '042U6DK86f0',
+        youtubeId: 'Qor_XmKRSa8',
       },
     ],
   },
