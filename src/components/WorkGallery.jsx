@@ -87,7 +87,7 @@ const galleryItems = [
       {
         path: '3d-art/3D/AUTODESK MAYA/gun_1.mp4',
         type: 'youtube',
-        youtubeId: 'en66WmDHq0s',
+        youtubeId: 'jkxNTrkKT9Q',
       },
       { path: 'motion-graphics/visual-media-showcase.mp4', type: 'video' },
     ],
