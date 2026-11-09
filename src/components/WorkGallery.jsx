@@ -5,6 +5,7 @@ const customTitles = {
   'WEHUB1.jpg': 'WeHub - Promotional Campaign',
   'WhatsApp Image 2026-06-16 at 16.20.32 (1).jpeg': 'Creative Poster Design',
   'visual-media-showcase.mp4': 'Visual Media Showcase',
+  'gun_1.mp4': 'Maya Weapon Animation',
   'dotnkey 3.png': 'Dot & Key - Campaign Poster',
   'jbl.png': 'JBL - Product Advertisement',
   'kum.png': 'Kum - Creative Poster',
@@ -83,16 +84,32 @@ const galleryItems = [
     category: 'Motion graphics',
     items: [
       { path: 'motion-graphics/Tohani_Switch Commercial.mp4', type: 'video' },
-      { path: '3d-art/3D/AUTODESK MAYA/gun_1.mp4', type: 'video' },
+      {
+        path: '3d-art/3D/AUTODESK MAYA/gun_1.mp4',
+        type: 'youtube',
+        youtubeId: 'en66WmDHq0s',
+      },
       { path: 'motion-graphics/visual-media-showcase.mp4', type: 'video' },
     ],
   },
   {
     category: 'Unreal Engine',
     items: [
-      { path: '3d-art/Unreal engine/Forsaken depth .mp4', type: 'video' },
-      { path: '3d-art/Unreal engine/arcane empire.mp4', type: 'video' },
-      { path: '3d-art/Unreal engine/silent currents.mp4', type: 'video' },
+      {
+        path: '3d-art/Unreal engine/Forsaken depth .mp4',
+        type: 'youtube',
+        youtubeId: 'F6BOCnwy6FU',
+      },
+      {
+        path: '3d-art/Unreal engine/arcane empire.mp4',
+        type: 'youtube',
+        youtubeId: 'oPeH3lmMgQM',
+      },
+      {
+        path: '3d-art/Unreal engine/silent currents.mp4',
+        type: 'youtube',
+        youtubeId: '042U6DK86f0',
+      },
     ],
   },
 ].flatMap(({ category, items }) =>
@@ -115,6 +132,7 @@ const getTitle = (path) => {
 };
 
 const getAssetUrl = (path) => `/works/${path.split('/').map(encodeURIComponent).join('/')}`;
+const getYoutubeThumbnail = (youtubeId) => `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`;
 
 const getDescription = (item) => {
   const title = getTitle(item.path);
@@ -202,7 +220,14 @@ export default function WorkGallery() {
               }`}
               aria-label={`Open ${title}`}
             >
-              {item.type === 'video' ? (
+              {item.type === 'youtube' ? (
+                <img
+                  src={getYoutubeThumbnail(item.youtubeId)}
+                  alt={title}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+              ) : item.type === 'video' ? (
                 <video
                   src={assetUrl}
                   muted
@@ -246,7 +271,15 @@ export default function WorkGallery() {
             }`}
             onClick={(event) => event.stopPropagation()}
           >
-            {selectedItem.type === 'video' ? (
+            {selectedItem.type === 'youtube' ? (
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${selectedItem.youtubeId}?autoplay=1&rel=0`}
+                title={getTitle(selectedItem.path)}
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowFullScreen
+                className="aspect-video w-[min(90vw,960px)] rounded-xl border-0 shadow-2xl"
+              />
+            ) : selectedItem.type === 'video' ? (
               <video
                 src={getAssetUrl(selectedItem.path)}
                 controls
