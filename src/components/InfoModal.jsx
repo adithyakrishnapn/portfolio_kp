@@ -33,24 +33,24 @@ export default function InfoModal({ activeSection, onClose, onHoverChange }) {
         </button>
 
         {/* WORK SECTION */}
-{activeSection === 'work' && (
-  <div className="section-content">
-    <div className="flex items-center gap-2 mb-2 text-white/60 text-xs tracking-[0.2em] uppercase">
-      <Award className="w-4 h-4 text-white" />
-      <span>Selected Disciplines</span>
-    </div>
+        {activeSection === 'work' && (
+          <div className="section-content">
+            <div className="flex items-center gap-2 mb-2 text-white/60 text-xs tracking-[0.2em] uppercase">
+              <Award className="w-4 h-4 text-white" />
+              <span>Selected Disciplines</span>
+            </div>
 
-    <h3 className="font-script text-4xl sm:text-5xl mb-2">
-      Creative Showcase
-    </h3>
+            <h3 className="font-script text-4xl sm:text-5xl mb-2">
+              Creative Showcase
+            </h3>
 
-    <p className="text-white/60 text-sm mb-4">
-      A collection of graphic design, 3D art and motion graphics.
-    </p>
+            <p className="text-white/60 text-sm mb-4">
+              A collection of graphic design, 3D art and motion graphics.
+            </p>
 
-    <WorkGallery />
-  </div>
-)}
+            <WorkGallery />
+          </div>
+        )}
 
         {/* ABOUT SECTION */}
         {activeSection === 'about' && (
@@ -69,7 +69,7 @@ export default function InfoModal({ activeSection, onClose, onHoverChange }) {
             <div className="p-4 rounded-2xl bg-white/5 border border-white/10">
               <h5 className="text-xs uppercase tracking-widest text-white/60 mb-2">Creative Toolkit</h5>
               <div className="flex flex-wrap gap-2 text-xs">
-                {['Blender 3D', 'Premiere Pro', 'After Effects', 'Photoshop','Adobe Indesign','Autodesk Maya' , 'Illustrator', 'Premiere Pro', 'Figma', 'Unreal Engine'].map((tool) => (
+                {['Blender 3D', 'Premiere Pro', 'After Effects', 'Photoshop', 'Adobe Indesign', 'Autodesk Maya', 'Illustrator', 'Premiere Pro', 'Figma', 'Unreal Engine'].map((tool) => (
                   <span key={tool} className="px-3 py-1 rounded-full bg-white/10 text-white/90">
                     {tool}
                   </span>
@@ -106,14 +106,14 @@ export default function InfoModal({ activeSection, onClose, onHoverChange }) {
               </a>
 
               <div className="grid grid-cols-2 gap-3">
-               <a
-  href="tel:+91859061023"
-  onMouseEnter={() => onHoverChange && onHoverChange(true)}
-  onMouseLeave={() => onHoverChange && onHoverChange(false)}
-  className="flex items-center justify-center p-3 rounded-xl bg-white/5 hover:bg-white/15 transition-all border border-white/10 text-xs font-medium"
->
-  +91 859061023
-</a>
+                <a
+                  href="tel:+918590616023"
+                  onMouseEnter={() => onHoverChange && onHoverChange(true)}
+                  onMouseLeave={() => onHoverChange && onHoverChange(false)}
+                  className="flex items-center justify-center p-3 rounded-xl bg-white/5 hover:bg-white/15 transition-all border border-white/10 text-xs font-medium"
+                >
+                  +91 8590616023
+                </a>
                 <a
                   href="https://instagram.com"
                   target="_blank"
